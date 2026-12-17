@@ -7,9 +7,9 @@ Repositori ini memuat seluruh aset Tugas Akhir, meliputi *source code* firmware,
 1. **ASCON-AEAD128** (NIST SP 800-232) sebagai implementasi utama, dan
 2. **ChaCha20-Poly1305** (RFC 8439) sebagai implementasi pembanding.
 
-> **Video simulasi perangkat:** https://www.youtube.com/watch?v=aObp-zUMLXI
+> **Video simulasi perangkat:** https://youtu.be/4VvVJ23Qpj8
 >
-> [![Simulasi SD-Blocker](https://img.youtube.com/vi/aObp-zUMLXI/maxresdefault.jpg)][(https://youtu.be/4VvVJ23Qpj8)]
+> [![Simulasi SD-Blocker](https://img.youtube.com/vi/4VvVJ23Qpj8/hqdefault.jpg)](https://youtu.be/4VvVJ23Qpj8)
 
 ---
 
@@ -171,4 +171,4 @@ Proyek ini merupakan Tugas Akhir:
 >
 > Seto Yudhistiro Hatmojo, IV Rekayasa Perangkat Keras Kriptografi, Politeknik Siber dan Sandi Negara, 2026.
 
-Video simulasi pra-sidang: https://www.youtube.com/watch?v=aObp-zUMLXI
+Video simulasi pra-sidang: https://youtu.be/4VvVJ23Qpj8
