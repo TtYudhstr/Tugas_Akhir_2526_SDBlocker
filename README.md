@@ -9,7 +9,7 @@ Repositori ini memuat seluruh aset Tugas Akhir, meliputi *source code* firmware,
 
 > **Video simulasi perangkat:** https://www.youtube.com/watch?v=aObp-zUMLXI
 >
-> [![Simulasi SD-Blocker](https://img.youtube.com/vi/aObp-zUMLXI/maxresdefault.jpg)](https://www.youtube.com/watch?v=aObp-zUMLXI)
+> [![Simulasi SD-Blocker](https://img.youtube.com/vi/aObp-zUMLXI/maxresdefault.jpg)][(https://youtu.be/4VvVJ23Qpj8)]
 
 ---
 
